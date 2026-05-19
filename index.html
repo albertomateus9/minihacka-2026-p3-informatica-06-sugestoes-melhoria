@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sugestões de Melhorias para a Escola | MiniHacka P3 Informática</title>
+    <meta name="description" content="Um site para coletar sugestões de melhorias para a escola, permitindo registrar ideias, organizar categorias e acompanhar quais propostas estão em análise." />
+    <meta name="theme-color" content="#15803d" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body style="--primary: #15803d; --secondary: #2563eb; --accent: #fbbf24;">
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Sugestões de Melhorias para a Escola">
+        <span class="brand-mark">06</span>
+        <span>Sugestões</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#recursos">Recursos</a>
+        <a href="#exemplos">Exemplos</a>
+        <a href="#previa">Prévia</a>
+        <a href="#equipe">Equipe</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <h1>Sugestões de Melhorias para a Escola</h1>
+          <p class="tagline">Coleta, organização e acompanhamento de ideias da comunidade escolar.</p>
+          <p>Um site para coletar sugestões de melhorias para a escola, permitindo registrar ideias, organizar categorias e acompanhar quais propostas estão em análise.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#previa">Enviar sugestão</a>
+            <a class="button button-secondary" href="#equipe">Conhecer equipe</a>
+          </div>
+          <ol class="step-list" aria-label="Fluxo principal"><li>Enviar ideia</li><li>Receber apoios</li><li>Acompanhar status</li></ol>
+        </div>
+        <div class="hero-media" aria-label="Visual do projeto">
+          <img src="assets/visual.svg" alt="Prévia visual do site Sugestões de Melhorias para a Escola" />
+        </div>
+      </section>
+
+      <section class="section" id="recursos">
+        <div class="section-heading">
+          <span>Projeto da equipe 06</span>
+          <h2>Exemplo genérico ligado à ideia da equipe.</h2>
+        </div>
+        <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-index">01</span>
+          <h3>Formulário simples</h3>
+          <p>Aluno ou servidor registra melhoria com categoria e descrição.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-index">02</span>
+          <h3>Votação de prioridade</h3>
+          <p>Ideias podem receber apoio para ajudar a escola a priorizar demandas.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-index">03</span>
+          <h3>Status transparente</h3>
+          <p>Sugestões aparecem como recebidas, em análise, aprovadas ou concluídas.</p>
+        </article></div>
+      </section>
+
+      <section class="section examples-section" id="exemplos">
+        <div class="section-heading">
+          <span>Exemplos de uso</span>
+          <h2>Dados fictícios para demonstrar o funcionamento.</h2>
+        </div>
+        <div class="examples-grid">
+        <article class="example-card">
+          <h3>Melhoria de espaço</h3>
+          <p>Sugestão para organizar área de convivência ou laboratório.</p>
+        </article>
+        <article class="example-card">
+          <h3>Pedido de material</h3>
+          <p>Comunidade solicita itens úteis para aulas e projetos.</p>
+        </article>
+        <article class="example-card">
+          <h3>Acompanhamento</h3>
+          <p>Todos visualizam se a ideia foi recebida, analisada ou concluída.</p>
+        </article></div>
+      </section>
+
+      <section class="section preview-section" id="previa">
+        <div class="preview-copy">
+          <span>Prévia interativa</span>
+          <h2>Troque o cenário e veja uma simulação.</h2>
+          <p data-demo-summary>Sugestão fictícia para melhorar área de convivência.</p>
+          <div class="chip-row" aria-label="Opções da prévia">
+          <button class="chip is-active" type="button" data-scenario-title="Mais bancos no pátio" data-scenario-summary="Sugestão fictícia para melhorar área de convivência." data-scenario-meta="32 apoios" data-scenario-detail="A ideia entra em análise e recebe comentários da coordenação.">Espaço</button>
+          <button class="chip" type="button" data-scenario-title="Extensões para laboratório" data-scenario-summary="Pedido de melhoria para facilitar aulas práticas." data-scenario-meta="Status: recebida" data-scenario-detail="O formulário guarda justificativa e local relacionado à sugestão.">Materiais</button>
+          <button class="chip" type="button" data-scenario-title="Sugestão concluída" data-scenario-summary="Painel mostra uma melhoria aprovada e finalizada." data-scenario-meta="Status: concluída" data-scenario-detail="A comunidade acompanha o que mudou depois das contribuições.">Transparência</button></div>
+          <article class="demo-panel" aria-live="polite">
+            <span data-demo-meta>32 apoios</span>
+            <strong data-demo-title>Mais bancos no pátio</strong>
+            <p data-demo-detail>A ideia entra em análise e recebe comentários da coordenação.</p>
+          </article>
+          <button class="button button-primary" type="button" data-demo-action>Enviar sugestão</button>
+          <p class="counter" data-counter>Interações nesta visita: 0</p>
+        </div>
+        <div class="metric-grid">
+          <article class="metric-card">
+            <span>Sugestões</span>
+            <strong>34</strong>
+            <p>Ideias recebidas.</p>
+          </article>
+          <article class="metric-card">
+            <span>Em análise</span>
+            <strong>9</strong>
+            <p>Aguardando avaliação.</p>
+          </article>
+          <article class="metric-card">
+            <span>Concluídas</span>
+            <strong>6</strong>
+            <p>Melhorias realizadas.</p>
+          </article></div>
+      </section>
+
+      <section class="section team-section" id="equipe">
+        <div class="section-heading">
+          <span>Integrantes</span>
+          <h2>Funções da equipe no desenvolvimento.</h2>
+        </div>
+        <div class="team-grid">
+        <article class="member-card">
+          <span>Gerente de Ideias</span>
+          <strong>KACIO DE OLIVEIRA DE AVIZ</strong>
+        </article>
+        <article class="member-card">
+          <span>Designer</span>
+          <strong>GABRIEL OLIVER SACRAMENTO BORGES</strong>
+        </article>
+        <article class="member-card">
+          <span>Construtor(a) HTML</span>
+          <strong>DAVI CASSEB BATALHA</strong>
+        </article>
+        <article class="member-card">
+          <span>Estilista CSS</span>
+          <strong>ENOQUE FELIPE DO NASCIMENTO FERREIRA</strong>
+        </article></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>MiniHacka 2026-1 - 3º período de Informática (Integrado).</p>
+      <a href="#inicio">Voltar ao topo</a>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
